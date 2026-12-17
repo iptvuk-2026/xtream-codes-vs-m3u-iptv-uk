@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xtream Codes API vs. M3U Playlist URL: Which Login Method Should You Use? | IPTV UK</title>
+<meta name="description" content="Xtream Codes or M3U for IPTV UK? Compare the two login methods: what you type, how the TV guide loads, films and series menus, catch-up, security, and which apps support each. Plain-English guide from iptvuk.store.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://iptvuk.store/">IPTV <span>UK</span></a>
+    <nav class="top-nav">
+      <a href="https://iptvuk.store/">Home</a>
+      <a href="https://iptvuk.store/pricing/">Pricing</a>
+      <a href="https://iptvuk.store/guides/iptv-setup/">Setup Guides</a>
+      <a href="https://iptvuk.store/faq/">FAQ</a>
+      <a class="nav-cta" href="https://iptvuk.store/pricing/">Get IPTV UK</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Xtream Codes &middot; M3U Playlist &middot; EPG &middot; UK Login Guide</p>
+      <h1>Xtream Codes API vs. M3U Playlist URL: Which Login Method Should You Use?</h1>
+      <p class="lede">Open almost any IPTV player and it asks the same question before it shows a channel: log in with Xtream Codes, or add an M3U playlist? Most providers send you both for the same account, and both open the same channels. The choice still matters: it decides whether the guide fills in by itself, whether films get their own menus, and how easy the details are to type with a remote.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://iptvuk.store/pricing/">See IPTV UK Plans</a>
+        <a class="btn btn-ghost" href="https://iptvuk.store/guides/iptv-setup/">Read the Full Setup Guide</a>
+      </div>
+      <p class="hero-note">Recommended service throughout this guide: <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a>.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <section class="intro">
+    <h2>The Short Answer First</h2>
+    <p>If your player supports Xtream Codes, use it. That holds for most people on most devices: a Firestick, an Android box, a phone, a tablet or a computer running a modern player. The login is three short fields, the guide usually loads by itself, and films and series get their own menus. Keep the M3U link as your backup for players without that login, and for quick tests in VLC.</p>
+    <p>Neither method changes the channels, the picture quality, or the speed of the stream: both connect to the same account on the same server. The difference is only in how the player asks the server for the list. See our <a href="https://iptvuk.store/guides/what-is-iptv/">what is IPTV guide</a> and <a href="https://iptvuk.store/guides/iptv-internet-speed/">internet speed guide</a>.</p>
+  </section>
+
+  <section>
+    <h2>What an M3U Playlist Actually Is</h2>
+    <p>An M3U playlist is a plain text file, and a playlist link is its web address on your provider&rsquo;s server. Inside the file, every channel is two lines: a line of information about the channel, starting with <code>#EXTINF</code>, and the stream address underneath it. Your player downloads the whole file in one go, reads it from top to bottom, and builds its channel list from it.</p>
+    <p>The information line carries more than the channel name. It can carry a category label, called a group title, a logo address, and a guide identifier known as a <code>tvg-id</code>, which links the channel to its entry in the programme guide. The first line can also carry a <code>url-tvg</code> value pointing at the guide file, so some players find the guide automatically. When those pieces are missing, you get a flat list and an empty guide.</p>
+    <p>Because the whole list arrives as one file, the player cannot ask the server for anything else: no films library, no series seasons, no catch-up. The file is also a snapshot: if your provider adds channels or moves a stream, your player only sees the change when it downloads the file again. Refreshing the playlist in the player&rsquo;s settings fixes it. The link itself usually carries your login inside it, so never paste it into a forum or a screenshot. See our <a href="https://iptvuk.store/guides/m3u-playlist/">M3U playlist guide</a>.</p>
+  </section>
+
+  <section>
+    <h2>What an Xtream Codes Login Actually Is</h2>
+    <p>An Xtream Codes login is three short pieces of information: a server address, a username and a password. The name comes from a server panel that many IPTV services once used; today it simply describes a login format most servers and players support. Instead of downloading one big file, the player logs in once and asks the server for each part separately: the live channels, the film library, the series, and the programme guide.</p>
+    <p>That separation is what makes the experience feel organised. Live channels arrive grouped into categories, films with posters, series with seasons and episodes, and the guide through the same login, so there is normally nothing extra to paste in. Catch-up, where your provider offers it, also needs this login: a plain playlist file cannot say which programmes were recorded. If catch-up matters to you, the choice is already made.</p>
+    <p>Typing the details is also easier: a server address, a username and a password are all short, and fit in ordinary login fields a television remote can manage. An M3U link, by contrast, can run to well over a hundred characters and must be typed exactly. Our <a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes guide</a> walks through the three fields. One caveat: Xtream Codes is a login format, not an open standard, so small differences exist between servers and players; when you meet one, the M3U link is your fallback.</p>
+  </section>
+
+  <section>
+    <h2>Xtream Codes vs. M3U: Side by Side</h2>
+    <table class="compare-table">
+      <tr><th>Feature</th><th>Xtream Codes login</th><th>M3U playlist link</th></tr>
+      <tr><td>What you enter</td><td>Server, username, password</td><td>One long link, or a playlist file</td></tr>
+      <tr><td>Channel list</td><td>Fetched from the server, grouped</td><td>One file, read top to bottom</td></tr>
+      <tr><td>Programme guide (EPG)</td><td>Usually automatic</td><td>Needs a separate XMLTV link</td></tr>
+      <tr><td>Films and series</td><td>Separate menus with posters</td><td>Depends on the player; often one long list</td></tr>
+      <tr><td>Catch-up TV</td><td>Supported where offered</td><td>Not available from a playlist file</td></tr>
+      <tr><td>Typing with a TV remote</td><td>Easy: three short fields</td><td>Hard: one long link, typed exactly</td></tr>
+      <tr><td>Updates</td><td>Fresh data on each login</td><td>Only when the playlist is re-downloaded</td></tr>
+      <tr><td>Works in the most players</td><td>Most modern players</td><td>Almost every player, including VLC</td></tr>
+      <tr><td>Testing one channel fast</td><td>Needs the full player login</td><td>Paste into VLC and press play</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>The Programme Guide: Where the Difference Shows Most</h2>
+    <p>The guide is where most people first feel the difference. With an Xtream Codes login, the player asks the server for the guide as part of the login, and titles usually appear within a minute or two. With an M3U link, the guide is a separate XMLTV file, and the player only shows it if you give it that link as well. Some providers include the guide address inside the playlist file itself, in the <code>url-tvg</code> value, and a good player picks it up automatically. Others send the guide link separately, and if you never paste it in, the guide stays empty while the channels play perfectly.</p>
+    <p>Even with the guide link added, it only lines up when the channel&rsquo;s <code>tvg-id</code> and the time zone match. A guide three hours late is almost always a time-zone setting. If the guide is empty for some channels but full for others, switching to Xtream Codes often fills them in. Our <a href="https://iptvuk.store/guides/epg/">EPG guide</a> and the <a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG not updating help page</a> walk through both fixes.</p>
+  </section>
+
+  <section>
+    <h2>Films, Series and Catch-Up</h2>
+    <p>With an Xtream Codes login, the server sends films and series as separate sections, so the player can show posters, seasons and episodes, and search across them. With an M3U link, they are simply more entries in the same text file. TiviMate and IPTV Smarters Pro sort them by group title; simpler players show one long list.</p>
+  </section>
+
+  <section>
+    <h2>Which Apps Support Which Method?</h2>
+    <p>Most modern players support both: you rarely have to change player to change method. TiviMate, IPTV Smarters Pro, XCIPTV and IBO Player Pro all take an Xtream Codes login and an M3U link, and switching between them takes about a minute. Our <a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate guide</a> and <a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro page</a> cover both login screens, and our <a href="https://iptvuk.store/iptv-apps/xciptv/">XCIPTV page</a> covers the same choice there.</p>
+    <p>The exceptions are at the edges. VLC, the free player many people use on a laptop, takes an M3U link and nothing else: no Xtream Codes login, no guide, no films menu — so good for a quick test, so poor as a daily player. Kodi takes both, through its PVR add-ons, but needs more setup. IBO Player Pro and Smart IPTV take both. MAG boxes use a third method, a portal address tied to the box&rsquo;s MAC address, covered in our <a href="https://iptvuk.store/iptv-devices/">devices guides</a>.</p>
+  </section>
+
+  <section>
+    <h2>Security: What Each Method Exposes</h2>
+    <p>Both methods protect the same account. An M3U link carries your username and password inside the address itself, in plain text, so anyone who sees the link can use your account. An Xtream Codes login keeps the password in its own field, but the three fields together are the same account, and a screenshot of them gives the same access. Never share the full details, and never post a screenshot that shows them.</p>
+    <p>If you suspect the details have leaked, ask your provider for a new password and update every device; changing it changes both the Xtream Codes login and the M3U link. A playlist file saved on a computer holds the same credentials, so do not leave it in a downloads folder other people use.</p>
+  </section>
+
+  <section>
+    <h2>Setting Up Each Method, Step by Step</h2>
+    <p>Start with the details exactly as your provider sent them, and keep them in front of you while you type. Do not type from memory.</p>
+    <ol class="step-list">
+      <li><strong>Xtream Codes login.</strong> Choose Add Playlist, then Xtream Codes API or XC Login. Enter the server address exactly as sent, including <code>http://</code> and the port, such as <code>:8080</code>, and nothing after it. Enter the username and password exactly; both are case-sensitive.</li>
+      <li><strong>M3U playlist link.</strong> Choose Add Playlist, then M3U Playlist or Playlist URL. Paste the full link exactly as sent. If your provider also sent a guide link, add it in the EPG field on the same screen.</li>
+      <li><strong>Check the guide and the films.</strong> Open the guide and the films and series sections, and confirm they list titles, not empty folders. If the guide is empty with M3U, add the guide link; with Xtream Codes, refresh once and wait five minutes.</li>
+      <li><strong>Play one channel for a minute.</strong> Pick a live channel and watch it for a full minute at normal evening time. A channel that freezes is a connection question, covered by our <a href="https://iptvuk.store/help/iptv-freezing/">freezing fixes</a> and <a href="https://iptvuk.store/help/iptv-buffering/">buffering fixes</a>. One that never loads is covered by our <a href="https://iptvuk.store/help/iptv-channels-not-loading/">channels not loading guide</a>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Troubleshooting: The Fixes That Work</h2>
+    <table class="compare-table">
+      <tr><th>Problem</th><th>Most likely cause</th><th>Fix</th></tr>
+      <tr><td>Login fails with Xtream Codes</td><td>Server address wrong, or a missing port</td><td>Copy the server address exactly, with http:// and the port</td></tr>
+      <tr><td>Login fails with M3U</td><td>Link pasted short, characters missing</td><td>Paste the full link from the original message</td></tr>
+      <tr><td>Guide is empty with M3U</td><td>No guide link added</td><td>Add the XMLTV guide link, or use Xtream Codes</td></tr>
+      <tr><td>Guide is empty with Xtream Codes</td><td>Guide still downloading, or wrong time zone</td><td>Wait five minutes, refresh, check the time zone</td></tr>
+      <tr><td>Channels stop loading after weeks</td><td>Stale M3U file, or old server address saved</td><td>Refresh the playlist, or re-enter the details</td></tr>
+      <tr><td>Films show as one long list</td><td>M3U in a player that does not sort by group</td><td>Use Xtream Codes, or a player that sorts by group</td></tr>
+      <tr><td>Catch-up is missing</td><td>Logged in with M3U, which cannot carry catch-up</td><td>Log in with Xtream Codes instead</td></tr>
+    </table>
+    <p>If only some channels fail, the playlist or the account is the likely cause: our <a href="https://iptvuk.store/help/iptv-not-working/">IPTV not working guide</a> and <a href="https://iptvuk.store/help/iptv-login-problems/">login problems page</a> cover the next steps.</p>
+  </section>
+
+  <section class="faq">
+    <h2>Xtream Codes vs. M3U: Frequently Asked Questions</h2>
+    <h3>Can I turn my M3U link into an Xtream Codes login?</h3>
+    <p>No. An Xtream Codes login needs a server that supports it, and you cannot create one from a plain playlist file. Most providers offer both for the same account, so ask your provider for the three fields.</p>
+    <h3>Do both methods use the same subscription?</h3>
+    <p>Yes. Both connect to the same account, with the same channels, expiry date and connections. Using one does not use up the other. See the <a href="https://iptvuk.store/iptv-channels/">channels list</a> and the <a href="https://iptvuk.store/pricing/">pricing page</a>.</p>
+    <h3>Why does my guide work on one device but not another?</h3>
+    <p>Usually because the two devices logged in different ways: one with Xtream Codes, where the guide loads automatically, and one with M3U, where the guide link was never added. Log the second device in the same way as the first, or add its guide link.</p>
+  </section>
+
+  <section class="verdict">
+    <h2>The Verdict</h2>
+    <p>Use the Xtream Codes login on any modern player that offers it: three short fields, a guide that loads by itself, films and series in their own menus, and catch-up where offered. Keep the M3U link for players that only take a playlist, and for quick tests in VLC. Both open the same account, so the choice is about convenience, not quality. Set it up once with a subscription from <a href="https://iptvuk.store/pricing/">IPTV UK at iptvuk.store</a>.</p>
+    <p class="disclaimer">This guide is for information purposes only. Xtream Codes and M3U are login formats; neither supplies channels on its own. You must add your own lawful subscription.</p>
+  </section>
+  </div>
+
+</main>
+<footer class="explore">
+  <div class="wrap">
+    <h2>Explore More from IPTV UK</h2>
+    <div class="explore-grid">
+      <div class="explore-group">
+        <h3>IPTV UK</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/">IPTV UK Home</a></li>
+          <li><a href="https://iptvuk.store/pricing/">IPTV Pricing</a></li>
+          <li><a href="https://iptvuk.store/iptv-channels/">IPTV Channels</a></li>
+          <li><a href="https://iptvuk.store/faq/">IPTV FAQ</a></li>
+          <li><a href="https://iptvuk.store/about/">About IPTV UK</a></li>
+          <li><a href="https://iptvuk.store/contact/">Contact IPTV UK</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/guides/">All IPTV Guides</a></li>
+          <li><a href="https://iptvuk.store/guides/what-is-iptv/">What Is IPTV?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-setup/">IPTV Setup Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/is-iptv-legal-in-the-uk/">Is IPTV Legal in the UK?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-vs-sky/">IPTV vs Sky</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-internet-speed/">IPTV Internet Speed</a></li>
+          <li><a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/m3u-playlist/">M3U Playlist Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/epg/">EPG Guide</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>IPTV Apps</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-apps/">All IPTV Apps</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/xciptv/">XCIPTV</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/ibo-player/">IBO Player</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/smart-iptv/">Smart IPTV</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Devices</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-devices/">All IPTV Devices</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/firestick/">Firestick</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/android-tv/">Android TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/smart-tv/">Smart TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/samsung-tv/">Samsung TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/lg-tv/">LG TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/apple-tv/">Apple TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/iphone-ipad/">iPhone and iPad</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/windows-mac/">Windows and Mac</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Help &amp; Policies</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/help/">IPTV Help Centre</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-not-working/">IPTV Not Working</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-login-problems/">IPTV Login Problems</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-freezing/">IPTV Freezing Fixes</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG Not Updating</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-channels-not-loading/">Channels Not Loading</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-buffering/">IPTV Buffering Fixes</a></li>
+          <li><a href="https://iptvuk.store/terms-of-service/">Terms of Service</a></li>
+          <li><a href="https://iptvuk.store/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="https://iptvuk.store/refund-policy/">Refund Policy</a></li>
+          <li><a href="https://iptvuk.store/dmca-policy/">DMCA Policy</a></li>
+          <li><a href="https://iptvuk.store/editorial-policy/">Editorial Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">&copy; 2026 IPTV UK &mdash; <a href="https://iptvuk.store/">iptvuk.store</a>. This guide is for information purposes only.</p>
+  </div>
+</footer>
+</body>
+</html>
